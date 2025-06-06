@@ -57,7 +57,7 @@ The Content Editor automatically validates changes against the JSON schema when 
 To run the standards validator, open your terminal in the project directory and execute:
 
 ```bash
-python scripts/validation/validate_standards.py
+python -m scripts.validation.validate_standards
 ```
 
 This script will report any errors or warnings related to code quality, documentation, naming conventions, and content structure based on the rules defined in `docs/PROJECT_STANDARDS.md`.
