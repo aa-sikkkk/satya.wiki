@@ -17,7 +17,7 @@ The Community Editor (CLI JSON editor) allows you to view, edit, and validate th
 To start the Content Editor, open your terminal in the project directory and run:
 
 ```bash
-python teacher_tools/content_editor/main.py
+python -m teacher_tools.content_editor.content_editor_cli
 ```
 
 Once started, you will see a menu with options:
@@ -38,7 +38,7 @@ The analytics tools allow you to generate reports on student performance.
 To use the analytics CLI, open your terminal in the project directory and run:
 
 ```bash
-python teacher_tools/analytics/analytics_cli.py
+python -m teacher_tools.analytics.analytics_cli
 ```
 
 This will launch an interactive command-line interface where you can select from the following options:
@@ -67,8 +67,6 @@ Ensure the content also adheres to the [Content Quality Standards](docs/content-
 ## 6. Community Contribution
 
 The NEBedu content is community-editable. You can contribute to improving the content by making changes using the Content Editor and submitting them via the version control system (Git).
-
-*(Briefly explain the process of committing changes and creating a pull request if applicable)*
 
 ## 7. Troubleshooting
 
