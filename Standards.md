@@ -1,3 +1,15 @@
+# Satyá: Learning Companion 
+<div align="center">
+   <img height="100" width="180" src="https://github.com/user-attachments/assets/4faf37b4-bb01-47c7-b443-d58b6c3eff62">
+</div>
+
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Offline First](https://img.shields.io/badge/Offline-First-green)](https://github.com/aa-sikkkk/Satyá)
+
+An offline-first learning companion for students. Built with structured educational content, designed to work with Outdated Hardware.
+
+
 # Project Standards and Best Practices
 
 ## 1. Code Quality Standards
@@ -45,7 +57,7 @@
 
 ### 3.1 Directory Organization
 ```
-NEBedu/
+Satyá/
 ├── scripts/              # Data collection and processing scripts
 ├── ai_model/            # AI model implementation
 ├── student_app/         # Student-facing application
@@ -299,7 +311,7 @@ def test_process_student_response():
 ```python
 class ContentManager:
     """
-    Manages educational content for the NEBedu system.
+    Manages educational content for the Satyá system.
 
     This class handles loading, validating, and managing educational
     content in JSON format. It ensures content integrity and provides
