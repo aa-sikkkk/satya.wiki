@@ -1,1 +1,1 @@
-Welcome to the NEBedu wiki!
+Welcome to the Satyá wiki!
