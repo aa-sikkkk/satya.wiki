@@ -1,20 +1,30 @@
+# Satyá: Learning Companion 
+<div align="center">
+   <img height="100" width="180" src="https://github.com/user-attachments/assets/4faf37b4-bb01-47c7-b443-d58b6c3eff62">
+
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Offline First](https://img.shields.io/badge/Offline-First-green)](https://github.com/aa-sikkkk/Satyá)
+
+</div>
+
 # Technical Implementation Guide
 
 ## System Architecture Overview
 
-This document provides a detailed technical overview of the NEBedu project's system architecture, elucidating the structure, function, and interaction of its core components. The architecture is designed to support an offline-first, AI-enhanced learning experience with efficient data processing and community-driven content management, optimized for low-resource computing environments.
+This document provides a detailed technical overview of the Satyá project's system architecture, elucidating the structure, function, and interaction of its core components. The architecture is designed to support an offline-first, AI-enhanced learning experience with efficient data processing and community-driven content management, optimized for low-resource computing environments.
 
 ![architecture](https://github.com/user-attachments/assets/37d57fde-2f5e-4800-9769-31b61e684e1a)
 
-*Figure 1: NEBedu System Architecture Diagram*
+*Figure 1: Satyá System Architecture Diagram*
 
 ### 1. Data Acquisition and Processing Pipeline
 
-This pipeline is the initial stage of the NEBedu system, responsible for the systematic collection, refinement, and structuring of educational content from diverse sources into a format compatible with the project's requirements.
+This pipeline is the initial stage of the Satyá system, responsible for the systematic collection, refinement, and structuring of educational content from diverse sources into a format compatible with the project's requirements.
 
 #### 1.1 Web Crawler Module
 
-*   **Purpose:** To programmatically navigate and extract raw educational content from designated public online resources (URLs) relevant to the Nepali Grade 10 curriculum. This includes lecture notes, articles, exercises, and other educational materials that can serve as the foundation for the structured content database.
+*   **Purpose:** To programmatically navigate and extract raw educational content from designated public online resources (URLs) relevant to the Nepali Grade curriculum. This includes lecture notes, articles, exercises, and other educational materials that can serve as the foundation for the structured content database.
 *   **Inputs:** A predefined list of URLs targeting educational websites or online resources.
 *   **Outputs:** Raw, unstructured or semi-structured text data and associated metadata extracted from the source URLs.
 *   **Key Processes:**
@@ -98,7 +108,7 @@ This represents the student-facing part of the system and the mechanism for reco
 
 #### 3.1 CLI Learning Application (Offline Use)
 
-*   **Purpose:** The primary interface through which students interact with the NEBedu system. It delivers educational content and provides AI-powered assistance in an offline environment.
+*   **Purpose:** The primary interface through which students interact with the Satyá system. It delivers educational content and provides AI-powered assistance in an offline environment.
 *   **Inputs:** Structured content from the `JSON Content Repository` and the `Exported Model`.
 *   **Outputs:** Student learning interactions and requests.
 *   **Key Processes:**
@@ -149,7 +159,7 @@ This loop describes the process by which the educational content is maintained, 
     *   Integrating with Git commands to commit and manage content updates within the repository, facilitating version control and collaboration.
 *   **Technology/Implementation Notes:** A dedicated CLI application (`teacher_tools/content_editor/main.py`) using libraries like `rich` and `prompt_toolkit`, incorporating JSON schema validation logic and potentially Python's `subprocess` module or a Git library to interact with the version control system.
 
-This detailed breakdown illustrates the complete operational flow of the NEBedu system, from initial data acquisition and AI model preparation to student interaction, local logging, and the continuous improvement cycle facilitated by the community content editor. The architecture prioritizes offline functionality and resource efficiency to meet the project's goals.
+This detailed breakdown illustrates the complete operational flow of the Satyá system, from initial data acquisition and AI model preparation to student interaction, local logging, and the continuous improvement cycle facilitated by the community content editor. The architecture prioritizes offline functionality and resource efficiency to meet the project's goals.
 
 ## 📦 Dependencies
 
@@ -183,7 +193,7 @@ pytest-cov==4.1.0
 
 ## 📁 Directory Structure
 ```
-NEBedu/
+Satyá/
 ├── scripts/
 │   ├── data_collection/
 │   │   └── data/
@@ -499,7 +509,7 @@ python scripts/data_collection/crawler.py
 
 ## Teacher Content Editor CLI
 
-The Teacher Content Editor CLI is a command-line interface designed for teachers to manage educational content JSON files for NEBedu. It provides a user-friendly menu-driven experience, allowing teachers to perform the following actions:
+The Teacher Content Editor CLI is a command-line interface designed for teachers to manage educational content JSON files for Satyá. It provides a user-friendly menu-driven experience, allowing teachers to perform the following actions:
 
 - **Load Content File**: Load a JSON file containing educational content.
 - **List Topics**: Display a list of topics available in the loaded content.
