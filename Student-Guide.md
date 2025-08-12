@@ -1,18 +1,28 @@
-# NEBedu Student Guide
+# Satyá: Learning Companion 
+<div align="center">
+   <img height="100" width="180" src="https://github.com/user-attachments/assets/4faf37b4-bb01-47c7-b443-d58b6c3eff62">
 
-Welcome to the NEBedu Learning Companion! This guide will help you get started with the application and make the most of its features.
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Offline First](https://img.shields.io/badge/Offline-First-green)](https://github.com/aa-sikkkk/Satyá)
 
-## 1. What is NEBedu?
+</div>
 
-NEBedu is an offline AI learning companion for Grade 10 students in Nepal. It helps you study Computer Science, Science, and English using interactive content and AI assistance, even without internet access.
+# SatyáStudent Guide
+
+Welcome to the Satyá Learning Companion! This guide will help you get started with the application and make the most of its features.
+
+## 1. What is Satyá ?
+
+Satyá is an offline AI learning companion for students in Nepal. It helps you study Computer Science, Science, and English using interactive content and AI assistance, even without internet access.
 
 ## 2. Installation
 
-Your teacher or system administrator will likely install NEBedu for you. If you need to install it yourself, please refer to the detailed [Installation Guide](README.md#Installation).
+Your teacher or system administrator will likely install Satyá for you. If you need to install it yourself, please refer to the detailed [Installation Guide](README.md#Installation).
 
 ## 3. Starting the Application
 
-To start the NEBedu learning application, open your terminal or command prompt and run:
+To start the Satyá learning application, open your terminal or command prompt and run:
 
 ```bash
 python -m student_app.interface.cli_interface
@@ -43,7 +53,7 @@ Remember, all of this works offline!
 
 ## 6. Tracking Your Progress
 
-NEBedu tracks your learning progress locally on your device using your username.
+Satyá tracks your learning progress locally on your device using your username.
 
 - The application records your answers, the time taken, and the hints used.
 - You can access progress-related features from the main menu of the application:
@@ -56,7 +66,7 @@ This data helps you and your teacher understand which concepts you have mastered
 
 ## 7. Offline Functionality
 
-One of the key features of NEBedu is that it works entirely offline. Once installed, you do not need an internet connection to access the content or use the AI assistance.
+One of the key features of Satyá is that it works entirely offline. Once installed, you do not need an internet connection to access the content or use the AI assistance.
 
 ## 8. Troubleshooting
 
