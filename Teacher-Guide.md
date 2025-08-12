@@ -1,14 +1,24 @@
-# NEBedu Teacher Guide
+# Satyá: Learning Companion 
+<div align="center">
+   <img height="100" width="180" src="https://github.com/user-attachments/assets/4faf37b4-bb01-47c7-b443-d58b6c3eff62">
 
-This guide provides instructions for teachers on how to use the NEBedu tools for content management and student progress analysis.
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Offline First](https://img.shields.io/badge/Offline-First-green)](https://github.com/aa-sikkkk/Satyá)
+
+</div>
+
+# Satyá Teacher Guide
+
+This guide provides instructions for teachers on how to use the Satyá tools for content management and student progress analysis.
 
 ## 1. Introduction
 
-The NEBedu system includes tools specifically designed for teachers to manage educational content and monitor student learning.
+The Satyá system includes tools specifically designed for teachers to manage educational content and monitor student learning.
 
 ## 2. Installation
 
-Refer to the main [Installation Guide](README.md#Installation) for detailed steps on setting up the NEBedu system. The teacher tools are included in the standard installation.
+Refer to the main [Installation Guide](README.md#Installation) for detailed steps on setting up the Satyá's system. The teacher tools are included in the standard installation.
 
 ## 3. Content Management with the CLI Editor
 
@@ -66,7 +76,7 @@ Ensure the content also adheres to the [Content Quality Standards](docs/content-
 
 ## 6. Community Contribution
 
-The NEBedu content is community-editable. You can contribute to improving the content by making changes using the Content Editor and submitting them via the version control system (Git).
+The Satyá content is community-editable. You can contribute to improving the content by making changes using the Content Editor and submitting them via the version control system (Git).
 
 ## 7. Troubleshooting
 
