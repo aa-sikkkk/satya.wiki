@@ -1,13 +1,3 @@
-# Satyá: Learning Companion 
-<div align="center">
-   <img height="100" width="180" src="https://github.com/user-attachments/assets/4faf37b4-bb01-47c7-b443-d58b6c3eff62">
-
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Offline First](https://img.shields.io/badge/Offline-First-green)](https://github.com/aa-sikkkk/Satyá)
-
-</div>
-
 # Satya Student Guide
 
 Welcome to the Satya Learning Companion! This guide will help you get started with the application and make the most of its features.
@@ -18,7 +8,7 @@ Satya is an offline AI learning companion for Grade 10 students in Nepal. It hel
 
 ## 2. Installation
 
-Your teacher or system administrator will likely install Satya for you. If you need to install it yourself, please refer to the detailed [Installation Guide](README.md#Installation).
+Your teacher or system administrator will likely install Satya for you. If you need to install it yourself, please refer to the detailed [Installation Guide](https://github.com/aa-sikkkk/satya/blob/master/readme.md#installation).
 
 ## 3. Starting the Application
 
