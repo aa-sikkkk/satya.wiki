@@ -8,22 +8,38 @@
 
 </div>
 
-# SatyáStudent Guide
+# Satya Student Guide
 
-Welcome to the Satyá Learning Companion! This guide will help you get started with the application and make the most of its features.
+Welcome to the Satya Learning Companion! This guide will help you get started with the application and make the most of its features.
 
-## 1. What is Satyá ?
+## 1. What is Satya?
 
-Satyá is an offline AI learning companion for students in Nepal. It helps you study Computer Science, Science, and English using interactive content and AI assistance, even without internet access.
+Satya is an offline AI learning companion for Grade 10 students in Nepal. It helps you study Computer Science, Science, and English using interactive content and AI assistance, even without internet access.
 
 ## 2. Installation
 
-Your teacher or system administrator will likely install Satyá for you. If you need to install it yourself, please refer to the detailed [Installation Guide](README.md#Installation).
+Your teacher or system administrator will likely install Satya for you. If you need to install it yourself, please refer to the detailed [Installation Guide](README.md#Installation).
 
 ## 3. Starting the Application
 
-To start the Satyá learning application, open your terminal or command prompt and run:
+You can start Satya using the provided application file (recommended) or via command line.
 
+### Method 1: Using the Application (Recommended)
+
+1. Locate the **`SatyaGUI.exe`** file (usually provided by your teacher or in the `dist` folder).
+2. Double-click the file to launch the application.
+3. The graphical interface will open, ready for use.
+
+### Method 2: Running from Source (Advanced)
+
+If you are using the source code directly, open your terminal or command prompt in the `Satya` directory and run:
+
+**For Graphical Interface (GUI):**
+```bash
+python -m student_app.gui_app.main_window
+```
+
+**For Command Line Interface (CLI):**
 ```bash
 python -m student_app.interface.cli_interface
 ```
@@ -53,7 +69,7 @@ Remember, all of this works offline!
 
 ## 6. Tracking Your Progress
 
-Satyá tracks your learning progress locally on your device using your username.
+Satya tracks your learning progress locally on your device using your username.
 
 - The application records your answers, the time taken, and the hints used.
 - You can access progress-related features from the main menu of the application:
@@ -66,7 +82,7 @@ This data helps you and your teacher understand which concepts you have mastered
 
 ## 7. Offline Functionality
 
-One of the key features of Satyá is that it works entirely offline. Once installed, you do not need an internet connection to access the content or use the AI assistance.
+One of the key features of Satya is that it works entirely offline. Once installed, you do not need an internet connection to access the content or use the AI assistance.
 
 ## 8. Troubleshooting
 
