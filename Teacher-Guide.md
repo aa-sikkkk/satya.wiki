@@ -18,7 +18,7 @@ The Satyá system includes tools specifically designed for teachers to manage ed
 
 ## 2. Installation
 
-Refer to the main [Installation Guide](README.md#Installation) for detailed steps on setting up the Satyá's system. The teacher tools are included in the standard installation.
+Refer to the main [Installation Guide](https://github.com/aa-sikkkk/satya/blob/master/readme.md#installation) for detailed steps on setting up the Satyá's system. The teacher tools are included in the standard installation.
 
 ## 3. Content Management with the CLI Editor
 
